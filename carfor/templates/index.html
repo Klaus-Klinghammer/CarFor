@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarFor — Сравнение разгона</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f3f2ea; color: #17241d; font: 1rem/1.5 system-ui, sans-serif }
+    header, main { width: min(100% - 3rem, 64rem); margin: auto }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 1.4rem 0; border-bottom: 1px solid #aeb8ac }
+    strong { font-size: 1.6rem; letter-spacing: -.08em }
+    a { color: inherit; text-underline-offset: .25em }
+    main { padding: clamp(2.5rem, 9vh, 7rem) 0 }
+    h1 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1.1; letter-spacing: -.055em; margin: 0 0 1rem }
+    p { max-width: 39rem; margin-bottom: 2rem }
+    figure { position: relative; overflow: hidden; background: #193b30; color: #e6ff9d; margin: 0; padding: clamp(1.5rem, 6vw, 4rem); border-radius: .6rem }
+    .speed { font: bold clamp(3rem, 12vw, 8rem)/1 system-ui; letter-spacing: -.08em }
+    .unit { font-size: clamp(1rem, 2.5vw, 2rem); margin-left: .5em }
+    .scale { height: 1.2rem; margin-top: 2rem; border-top: 2px solid currentColor; background: repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 5%) }
+    figcaption { margin-top: 1rem; color: #e4eee6 }
+  </style>
+</head>
+<body>
+  <header><strong>CarFor</strong><a href="/docs">Документация API</a></header>
+  <main>
+    <h1>Сравнение разгона</h1>
+    <p>Здесь можно будет сравнить время разгона заводской машины и автомобиля после доработок.</p>
+    <figure>
+      <span class="speed">0–100</span><span class="unit">км/ч</span>
+      <div class="scale" aria-hidden="true"></div>
+      <figcaption>Старт с места</figcaption>
+    </figure>
+  </main>
+</body>
+</html>
