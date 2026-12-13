@@ -25,7 +25,7 @@ def test_health_tracks_migration(tmp_path, monkeypatch):
         command.upgrade(config, "head")
         response = client.get("/health")
         assert response.status_code == 200
-        assert response.json() == {"status": "ok", "database_revision": "0001"}
+        assert response.json() == {"status": "ok", "database_revision": "0002"}
         command.downgrade(config, "base")
         assert client.get("/health").status_code == 503
     finally:
